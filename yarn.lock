@@ -2039,9 +2039,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@mantine/core@npm:^9.8.2":
-  version: 9.9.0
-  resolution: "@mantine/core@npm:9.9.0"
+"@mantine/core@npm:^9.9.2":
+  version: 9.9.2
+  resolution: "@mantine/core@npm:9.9.2"
   dependencies:
     "@floating-ui/react": "npm:^0.27.20"
     clsx: "npm:^2.1.1"
@@ -2049,56 +2049,57 @@ __metadata:
     react-remove-scroll: "npm:^2.7.2"
     type-fest: "npm:^5.10.0"
   peerDependencies:
-    "@mantine/hooks": 9.9.0
+    "@mantine/hooks": 9.9.2
     react: ^19.2.0
     react-dom: ^19.2.0
-  checksum: 10/4cc914ae5770c6b4507858d788704f3e85af706dbecb79c8ad07175953907067979f6ec728f2e634a9c44f551dddc1b13b568ff4f550deb510dc8ed0cbbe3f22
+  checksum: 10/c3728b5988a2ad67a8a4e397155c3cba3430589e3c519cbd7c0af0d243579ff099aeba2e2340d29ffd3a2f4b5eef7b112c1eec546bdb8c1a19737163f855162c
   languageName: node
   linkType: hard
 
-"@mantine/form@npm:^9.8.2":
-  version: 9.9.0
-  resolution: "@mantine/form@npm:9.9.0"
+"@mantine/form@npm:^9.9.2":
+  version: 9.9.2
+  resolution: "@mantine/form@npm:9.9.2"
   dependencies:
     "@standard-schema/spec": "npm:^1.1.0"
     fast-deep-equal: "npm:^3.1.3"
     klona: "npm:^2.0.6"
   peerDependencies:
     react: ^19.2.0
-  checksum: 10/28ec56288fcedcecc1eaabd93e6910b5878852be6d4a6e97867bfefa0c0fa9ab3619bd1f1f91a8b54c8c031b8d6349b6748473860611c8b7fe9496415f828d34
+  checksum: 10/58dc9a674e7919546a5061d24668001a1301cafee71578416b8417f2756efc5ecf7b04aa097944f23aacce2053981498256b419b111a8c163f7b366c767ac71a
   languageName: node
   linkType: hard
 
-"@mantine/hooks@npm:^9.8.2":
-  version: 9.9.0
-  resolution: "@mantine/hooks@npm:9.9.0"
+"@mantine/hooks@npm:^9.9.2":
+  version: 9.9.2
+  resolution: "@mantine/hooks@npm:9.9.2"
   peerDependencies:
-    react: ^19.2.0
-  checksum: 10/2c0e85266411ed9f5d782d12d2e0035ebbb1980eb3bd6c66da3aae9f140b6519922c53196c0438247d7963d93da7c4a0219007d8dc649e709a056f084ddd47cb
-  languageName: node
-  linkType: hard
-
-"@mantine/notifications@npm:^9.8.2":
-  version: 9.9.0
-  resolution: "@mantine/notifications@npm:9.9.0"
-  dependencies:
-    "@mantine/store": "npm:9.9.0"
-    react-transition-group: "npm:4.4.5"
-  peerDependencies:
-    "@mantine/core": 9.9.0
-    "@mantine/hooks": 9.9.0
     react: ^19.2.0
     react-dom: ^19.2.0
-  checksum: 10/a691787ba4adf9c01c6ce3fc03f4113db068a6dbb64a4e4aac0f93c17ff286db8ec28959362a18753e4a6414ab2d5e85f90375ecacd3132ba42933aaae671ee6
+  checksum: 10/ff431b7c6dd70636cffa4a2ad7270bb8895925eaca13f05a6cf41926b99b05e27110a492b99773847fad3a7797a16825c5bcaa8abcf674ed071f8a7a9e484f78
   languageName: node
   linkType: hard
 
-"@mantine/store@npm:9.9.0":
-  version: 9.9.0
-  resolution: "@mantine/store@npm:9.9.0"
+"@mantine/notifications@npm:^9.9.2":
+  version: 9.9.2
+  resolution: "@mantine/notifications@npm:9.9.2"
+  dependencies:
+    "@mantine/store": "npm:9.9.2"
+    react-transition-group: "npm:4.4.5"
+  peerDependencies:
+    "@mantine/core": 9.9.2
+    "@mantine/hooks": 9.9.2
+    react: ^19.2.0
+    react-dom: ^19.2.0
+  checksum: 10/373d842ff7f4a9721e469241531189d5601f84a866e3409903a4437178d957630b2afebefb38a2894c2182547d9f0feb558b2bb791d111303eb22787e8efe9c2
+  languageName: node
+  linkType: hard
+
+"@mantine/store@npm:9.9.2":
+  version: 9.9.2
+  resolution: "@mantine/store@npm:9.9.2"
   peerDependencies:
     react: ^19.2.0
-  checksum: 10/2961985667b3b2ddd07239a1f9269ab4419634c6a3a6ce97e952ce2757e37ffe516175063ca729c3953539474b5f4160bdcd56b850250312266d5dff67ab3342
+  checksum: 10/82349489503e3b3a2d9f749b2797831bcb92c4ddb86bf6990208ed2fcd3889b0245256999c6566192981d3ceff72aa6fa8f374a8b4d2c8c39d2a8f8f96ce86a8
   languageName: node
   linkType: hard
 
@@ -2111,10 +2112,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@next/env@npm:16.5.0, @next/env@npm:^16.4.6":
-  version: 16.5.0
-  resolution: "@next/env@npm:16.5.0"
-  checksum: 10/fc6e84d78f6ee9704fe225327fcf247176d9c2d4bf42f30ce88535ccc0139c9b8c4295be1192fc60168a7a87f97b1d63bb49533348752270787012a5ea2f3caa
+"@next/env@npm:16.5.3":
+  version: 16.5.3
+  resolution: "@next/env@npm:16.5.3"
+  checksum: 10/1d2aeac75a53e095d767cc903e8ddb45103285b7ecb4bef703e3c4137cab67493ad23ff478260a89ffde2559551105aeb7f1b934e5c536f9a66b2a0dff794a46
   languageName: node
   linkType: hard
 
@@ -2122,6 +2123,13 @@ __metadata:
   version: 13.5.11
   resolution: "@next/env@npm:13.5.11"
   checksum: 10/2d34ec742e28b4da54b7bfe62eb27c1c90f927f0dfe387a0af8c1a535faf75d80475e58a33472bdf722bab02349be074935e2bdf512b5fd0a46dab364700dd3d
+  languageName: node
+  linkType: hard
+
+"@next/env@npm:^16.4.6":
+  version: 16.5.0
+  resolution: "@next/env@npm:16.5.0"
+  checksum: 10/fc6e84d78f6ee9704fe225327fcf247176d9c2d4bf42f30ce88535ccc0139c9b8c4295be1192fc60168a7a87f97b1d63bb49533348752270787012a5ea2f3caa
   languageName: node
   linkType: hard
 
@@ -2259,58 +2267,58 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@next/swc-darwin-arm64@npm:16.5.0":
-  version: 16.5.0
-  resolution: "@next/swc-darwin-arm64@npm:16.5.0"
+"@next/swc-darwin-arm64@npm:16.5.3":
+  version: 16.5.3
+  resolution: "@next/swc-darwin-arm64@npm:16.5.3"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@next/swc-darwin-x64@npm:16.5.0":
-  version: 16.5.0
-  resolution: "@next/swc-darwin-x64@npm:16.5.0"
+"@next/swc-darwin-x64@npm:16.5.3":
+  version: 16.5.3
+  resolution: "@next/swc-darwin-x64@npm:16.5.3"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@next/swc-linux-arm64-gnu@npm:16.5.0":
-  version: 16.5.0
-  resolution: "@next/swc-linux-arm64-gnu@npm:16.5.0"
+"@next/swc-linux-arm64-gnu@npm:16.5.3":
+  version: 16.5.3
+  resolution: "@next/swc-linux-arm64-gnu@npm:16.5.3"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@next/swc-linux-arm64-musl@npm:16.5.0":
-  version: 16.5.0
-  resolution: "@next/swc-linux-arm64-musl@npm:16.5.0"
+"@next/swc-linux-arm64-musl@npm:16.5.3":
+  version: 16.5.3
+  resolution: "@next/swc-linux-arm64-musl@npm:16.5.3"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@next/swc-linux-x64-gnu@npm:16.5.0":
-  version: 16.5.0
-  resolution: "@next/swc-linux-x64-gnu@npm:16.5.0"
+"@next/swc-linux-x64-gnu@npm:16.5.3":
+  version: 16.5.3
+  resolution: "@next/swc-linux-x64-gnu@npm:16.5.3"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@next/swc-linux-x64-musl@npm:16.5.0":
-  version: 16.5.0
-  resolution: "@next/swc-linux-x64-musl@npm:16.5.0"
+"@next/swc-linux-x64-musl@npm:16.5.3":
+  version: 16.5.3
+  resolution: "@next/swc-linux-x64-musl@npm:16.5.3"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@next/swc-win32-arm64-msvc@npm:16.5.0":
-  version: 16.5.0
-  resolution: "@next/swc-win32-arm64-msvc@npm:16.5.0"
+"@next/swc-win32-arm64-msvc@npm:16.5.3":
+  version: 16.5.3
+  resolution: "@next/swc-win32-arm64-msvc@npm:16.5.3"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@next/swc-win32-x64-msvc@npm:16.5.0":
-  version: 16.5.0
-  resolution: "@next/swc-win32-x64-msvc@npm:16.5.0"
+"@next/swc-win32-x64-msvc@npm:16.5.3":
+  version: 16.5.3
+  resolution: "@next/swc-win32-x64-msvc@npm:16.5.3"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
@@ -2649,21 +2657,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tabler/icons-react@npm:^3.53.0":
-  version: 3.55.0
-  resolution: "@tabler/icons-react@npm:3.55.0"
+"@tabler/icons-react@npm:^3.62.0":
+  version: 3.62.0
+  resolution: "@tabler/icons-react@npm:3.62.0"
   dependencies:
-    "@tabler/icons": "npm:3.55.0"
+    "@tabler/icons": "npm:3.62.0"
   peerDependencies:
     react: ">= 16"
-  checksum: 10/4e4ab0d145e8c5a8c06d45938351768c0be07c7f0912fb4f74b2c2b3818075fea886692d98c5f764cb2842406ae5aaa2a7f81d63cd7b5ec8211bcabcb13e9c3f
+  checksum: 10/bcc996a2bc06075f1813da9701d820a1021719f55fb14c277940fb80c3dcfad4999042f7579691cccd9f4eaff10ee27a3416148d6d8e59bf9911ee3adf48349b
   languageName: node
   linkType: hard
 
-"@tabler/icons@npm:3.55.0":
-  version: 3.55.0
-  resolution: "@tabler/icons@npm:3.55.0"
-  checksum: 10/951a766a90355b0005f67a6cf196d547f83fc992bfd37bbdb82899f891b736b12e8990a81b663ab11ab8831346c6afb5e8fbc559779228ba6af844b8ce388541
+"@tabler/icons@npm:3.62.0":
+  version: 3.62.0
+  resolution: "@tabler/icons@npm:3.62.0"
+  checksum: 10/2f4840079d4a9f5233a859b5c2ef327b5754b1edd2058932e50a8c73a11f1c38e7f9f639396fe9d9cea18a334106b1a9433e0b010c6efe24c3aada1877fb1b03
   languageName: node
   linkType: hard
 
@@ -3888,9 +3896,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"botid@npm:^1.5.13":
-  version: 1.5.14
-  resolution: "botid@npm:1.5.14"
+"botid@npm:^1.5.17":
+  version: 1.5.17
+  resolution: "botid@npm:1.5.17"
   peerDependencies:
     next: "*"
     react: ^18.0.0 || ^19.0.0
@@ -3899,7 +3907,7 @@ __metadata:
       optional: true
     react:
       optional: true
-  checksum: 10/4657b8b1f323194dcef127c122075f46456d267a0793c92464d6332a6501501047575196145ff872cd0e896d0e942ccfa6e79c6c79fae3c415a3d1866ed2ac09
+  checksum: 10/31754d97863e51eda0a4a1b19008324a9ccc1e66079cada85108feac4e731affce0a8d0f416d1d247e04e1bf0fb2e98ed7d347e71563d1c400c2d39b9530cbba
   languageName: node
   linkType: hard
 
@@ -7005,20 +7013,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"next@npm:^16.4.6":
-  version: 16.5.0
-  resolution: "next@npm:16.5.0"
+"next@npm:^16.5.3":
+  version: 16.5.3
+  resolution: "next@npm:16.5.3"
   dependencies:
-    "@next/env": "npm:16.5.0"
+    "@next/env": "npm:16.5.3"
     "@next/safe-image-optimization": "npm:0.0.5"
-    "@next/swc-darwin-arm64": "npm:16.5.0"
-    "@next/swc-darwin-x64": "npm:16.5.0"
-    "@next/swc-linux-arm64-gnu": "npm:16.5.0"
-    "@next/swc-linux-arm64-musl": "npm:16.5.0"
-    "@next/swc-linux-x64-gnu": "npm:16.5.0"
-    "@next/swc-linux-x64-musl": "npm:16.5.0"
-    "@next/swc-win32-arm64-msvc": "npm:16.5.0"
-    "@next/swc-win32-x64-msvc": "npm:16.5.0"
+    "@next/swc-darwin-arm64": "npm:16.5.3"
+    "@next/swc-darwin-x64": "npm:16.5.3"
+    "@next/swc-linux-arm64-gnu": "npm:16.5.3"
+    "@next/swc-linux-arm64-musl": "npm:16.5.3"
+    "@next/swc-linux-x64-gnu": "npm:16.5.3"
+    "@next/swc-linux-x64-musl": "npm:16.5.3"
+    "@next/swc-win32-arm64-msvc": "npm:16.5.3"
+    "@next/swc-win32-x64-msvc": "npm:16.5.3"
     "@swc/helpers": "npm:0.5.24"
     baseline-browser-mapping: "npm:^2.9.19"
     caniuse-lite: "npm:^1.0.30001579"
@@ -7062,7 +7070,7 @@ __metadata:
       optional: true
   bin:
     next: ./dist/bin/next
-  checksum: 10/82281c278a510864ca57b9fd5e6da3be0d8053b332b8707dbd04e6afe1f521bf9e621bf808d037dfa75ff7a3e0ff3c3e54c384ecf90ffbbad3fbc4baf25fa59a
+  checksum: 10/b8b35bb8be777082dd4cdf39584f8562c1cb7c1601437869eff1473066aba0a37d81e3036ee36af6a29b704ea01623726565daf3d8a4938a9e2c20f0ebc95a12
   languageName: node
   linkType: hard
 
@@ -7456,15 +7464,15 @@ __metadata:
     "@axe-core/playwright": "npm:^4.14.1"
     "@babel/core": "npm:^7"
     "@googlemaps/js-api-loader": "npm:^2.1.3"
-    "@mantine/core": "npm:^9.8.2"
-    "@mantine/form": "npm:^9.8.2"
-    "@mantine/hooks": "npm:^9.8.2"
-    "@mantine/notifications": "npm:^9.8.2"
+    "@mantine/core": "npm:^9.9.2"
+    "@mantine/form": "npm:^9.9.2"
+    "@mantine/hooks": "npm:^9.9.2"
+    "@mantine/notifications": "npm:^9.9.2"
     "@next/bundle-analyzer": "npm:^16.4.6"
     "@next/env": "npm:^16.4.6"
     "@playwright/test": "npm:^1.65.1"
     "@serwist/next": "npm:^9.6.0"
-    "@tabler/icons-react": "npm:^3.53.0"
+    "@tabler/icons-react": "npm:^3.62.0"
     "@testing-library/dom": "npm:^10.4.2"
     "@testing-library/jest-dom": "npm:^8.0.0"
     "@testing-library/react": "npm:^16.3.3"
@@ -7479,7 +7487,7 @@ __metadata:
     "@typescript-eslint/parser": "npm:^8.74.0"
     "@vercel/analytics": "npm:^2.0.1"
     "@vercel/speed-insights": "npm:^2.1.1"
-    botid: "npm:^1.5.13"
+    botid: "npm:^1.5.17"
     eslint: "npm:^9.39.5"
     eslint-config-next: "npm:^16.4.6"
     eslint-config-prettier: "npm:^10.1.9"
@@ -7496,7 +7504,7 @@ __metadata:
     jest: "npm:^30.5.2"
     jest-environment-jsdom: "npm:^30.5.2"
     lint-staged: "npm:^17.6.3"
-    next: "npm:^16.4.6"
+    next: "npm:^16.5.3"
     next-sitemap: "npm:^4.2.3"
     nodemailer: "npm:^10.6.1"
     playwright-core: "npm:^1.65.1"
